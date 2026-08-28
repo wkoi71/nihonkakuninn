@@ -45,7 +45,7 @@ const NAV = [
 const SERVICE_SUB = [
   ["建築確認申請", "/flow"],
   ["住宅性能評価", "/evaluation"],
-  ["省エネ適合判定", "/energy"],
+  ["省エネ適合性判定", "/energy"],
   ["BELS（ベルス）", "/bels"],
   ["フラット35", "/flat35"],
 ];
@@ -114,8 +114,8 @@ function mountMobileNav() {
 }
 
 /* --- footer --- */
-const SERVICE_LINKS = { "建築確認申請": "/flow", "住宅性能評価": "/evaluation", "省エネ適合判定": "/energy", "BELS": "/bels", "フラット35": "/flat35" };
-const FOOT_SERVICES = ["建築確認申請", "住宅性能評価", "省エネ適合判定", "BELS", "フラット35"];
+const SERVICE_LINKS = { "建築確認申請": "/flow", "住宅性能評価": "/evaluation", "省エネ適合性判定": "/energy", "BELS": "/bels", "フラット35": "/flat35" };
+const FOOT_SERVICES = ["建築確認申請", "住宅性能評価", "省エネ適合性判定", "BELS", "フラット35"];
 function footLinks(items) {
   return items.map(t => `<li><a href="${SERVICE_LINKS[t] || "#"}">${t}${IC.chevR}</a></li>`).join("");
 }
