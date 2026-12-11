@@ -34,7 +34,10 @@
     let q = sb.from("news")
       .select("id, date, cat, title, body, status, publish_at")
       .or(`status.eq.published,and(status.eq.scheduled,publish_at.lte.${nowIso})`)
-      .order("date", { ascending: false });
+      .order("date", { ascending: false })
+      // 同じ日付は登録が新しい順。id まで指定して表示順を毎回固定する
+      .order("created_at", { ascending: false })
+      .order("id", { ascending: true });
     if (typeof limit === "number") q = q.limit(limit);
     const { data, error } = await q;
     if (error) { console.error("[news] fetch failed:", error); return withArchive ? archiveList() : []; }
