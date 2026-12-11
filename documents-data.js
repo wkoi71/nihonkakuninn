@@ -9,12 +9,12 @@ const DOC_GROUPS = [
   {
     label: "申請関係", icon: "clipDl", tint: "blue",
     items: [
-      { name: "確認申請書（建築物）R8.4.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1w88ZVh8GU2YwN6liJMhggjPljvPhVYDs/view" },
+      { name: "確認申請書（建築物）R8.11.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1haMy_k2-4G65xZ4ZbWomnVWymvc7l_4s/view" },
       { name: "確認申請書 別紙", type: "DOC", url: "https://drive.google.com/file/d/1lW1EjawgYU65Y2Jojvc3xSqws47hkGTr/view" },
       { name: "確認申請書（工作物）", type: "DOCX", url: "https://drive.google.com/file/d/1OHWu7pBPj1GPu1dBSv0gwbePXk5JhLeu/view" },
       { name: "確認申請書（昇降機）", type: "DOC", url: "https://drive.google.com/file/d/1zJ6uyzsfJI6m5LJvBSTt833PBincf7Gs/view" },
-      { name: "計画通知書（建築物）R8.4.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1KVXFfqsM45HIhZA3PtQzVDFirD8IvYhB/view" },
-      { name: "計画通知書（工作物）", type: "DOCX", url: "https://drive.google.com/file/d/1TDn1bOB-10kPBgklcw_TpXBDWore0MSx/view" },
+      { name: "計画通知書（建築物）R8.11.1〜", type: "DOC", url: "https://drive.google.com/file/d/1qDNwVqzpwePsoKULOAF10zgjDWnGTMb8/view" },
+      { name: "計画通知書（工作物）", type: "DOCX", url: "https://drive.google.com/file/d/1zAB7k9a3SK0jykMPRS4pZYXWoHZ7siRO/view" },
       { name: "計画通知書（昇降機）", type: "DOC", url: "https://drive.google.com/file/d/1Qfavj66wbwMNrzm5cTrZSeL-a_hwaAD8/view" },
       { name: "概要書 R8.4.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1oJw7bug3HFfbrbecAzZwFGzScWLZnajP/view" },
       { name: "築造計画概要書", type: "DOC", url: "https://drive.google.com/file/d/1N6EIYJPzl3HfUNmEDHRVDUKjQeK3M-mj/view" },
@@ -26,10 +26,10 @@ const DOC_GROUPS = [
   {
     label: "計画変更関係", icon: "edit", tint: "teal",
     items: [
-      { name: "計画変更申請書（建築物）R8.4.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1ur9-L0sKxvRK4Ambwu_aW_u7U7csUVFi/view" },
+      { name: "計画変更申請書（建築物）R8.11.1〜", type: "DOCX", url: "https://drive.google.com/file/d/17bT2gb8yfZAvhyS99IUiSsqv9E7eiD7n/view" },
       { name: "計画変更申請書（工作物）", type: "DOC", url: "https://drive.google.com/file/d/1JCo8259wF6EyDSpJcQAGNmnDMMYuw8E9/view" },
       { name: "計画変更申請書（昇降機）", type: "DOCX", url: "https://drive.google.com/file/d/146Ci5c4Vu4ZNBuvDhy1h8QmzQT7OINzk/view" },
-      { name: "計画変更通知書（建築物）R8.4.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1uP530UhxwYAZ2y6M40JZTScLCTstXvrw/view" },
+      { name: "計画変更通知書（建築物）R8.11.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1RFUI8hxLMknbGRw0IDPeWhp0LEyZfu6c/view" },
       { name: "計画変更通知書（工作物）", type: "DOC", url: "https://drive.google.com/file/d/1KJcGq_zWZSRiLWjsWNvRj-9av1ggLUDM/view" },
       { name: "計画変更通知書（昇降機）", type: "DOCX", url: "https://drive.google.com/file/d/10VN37JG6Vqsn9stgGZ7RCSSV1ZTPjnfl/view" },
     ],
