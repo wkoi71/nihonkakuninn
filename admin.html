@@ -336,7 +336,7 @@ body { background: #f3f7fc; font-size: 18px; line-height: 1.7; }
   </div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.108.2/dist/umd/supabase.js" integrity="sha384-nD3dwv4+ZqdYnmZKe/249ImlV04om7xTCcsoSeQYI+RO+XlKPoqAWaJR1M5SJH9p" crossorigin="anonymous"></script>
 <script src="supabase-config.js"></script>
 <script src="news-data.js"></script>
 <script src="news-client.js"></script>
@@ -363,10 +363,18 @@ async function boot() {
     return;
   }
   const session = await NewsClient.getSession();
-  if (session) enterMain(session); else showScreen("login");
-  NewsClient.onAuthChange((s) => { if (s) enterMain(s); else showScreen("login"); });
+  if (session) await enterMain(session); else showScreen("login");
+  NewsClient.onAuthChange(async (s) => { if (s) await enterMain(s); else showScreen("login"); });
 }
-function enterMain(session) {
+async function enterMain(session) {
+  if (!(await NewsClient.isAdmin())) {
+    await NewsClient.signOut();
+    const err = $("login-error");
+    err.textContent = "このアカウントには管理者権限がありません。";
+    err.style.display = "block";
+    showScreen("login");
+    return;
+  }
   $("user-email").textContent = session?.user?.email || "";
   showScreen("main");
   showView("list");

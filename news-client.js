@@ -65,8 +65,21 @@
   }
 
   /* ---------- 管理画面向け（要ログイン） ---------- */
+  async function isAdmin() {
+    if (!sb) return false;
+    const { data, error } = await sb.rpc("is_news_admin");
+    if (error) {
+      console.error("[news] admin check failed:", error);
+      return false;
+    }
+    return data === true;
+  }
+  async function requireAdmin() {
+    if (!(await isAdmin())) throw new Error("このアカウントには管理者権限がありません。");
+  }
   async function fetchAllNews() {
     if (!sb) return [];
+    await requireAdmin();
     const { data, error } = await sb.from("news")
       .select("id, date, cat, title, body, status, publish_at, updated_at")
       .order("updated_at", { ascending: false });
@@ -75,19 +88,22 @@
   }
   async function createNews(payload) {
     if (!sb) throw new Error("Supabase 未設定です。supabase-config.js を確認してください。");
+    await requireAdmin();
     const { data, error } = await sb.from("news").insert(payload).select().single();
     if (error) throw error;
     return data;
   }
   async function updateNews(id, payload) {
     if (!sb) throw new Error("Supabase 未設定です。");
-    payload.updated_at = new Date().toISOString();
-    const { data, error } = await sb.from("news").update(payload).eq("id", id).select().single();
+    await requireAdmin();
+    const update = { ...payload, updated_at: new Date().toISOString() };
+    const { data, error } = await sb.from("news").update(update).eq("id", id).select().single();
     if (error) throw error;
     return data;
   }
   async function deleteNews(id) {
     if (!sb) throw new Error("Supabase 未設定です。");
+    await requireAdmin();
     const { error } = await sb.from("news").delete().eq("id", id);
     if (error) throw error;
     return true;
@@ -119,6 +135,6 @@
     isConfigured: !!sb,
     fetchPublishedNews, fetchOneById, fetchAllNews,
     createNews, updateNews, deleteNews,
-    signIn, signOut, getSession, onAuthChange,
+    signIn, signOut, getSession, onAuthChange, isAdmin,
   };
 })(window);
