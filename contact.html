@@ -114,6 +114,8 @@
 .ct-submit:hover { transform: translateY(-2px); filter: saturate(1.05); }
 .ct-privacy { margin-top: 18px; font-size: 13px; color: var(--ink-500); }
 
+.ct-submit:disabled { opacity: .6; cursor: wait; transform: none; }
+.ct-send-error { margin-top: 18px; color: #c62828; font-size: 14.5px; font-weight: 700; line-height: 1.8; }
 /* confirm + done panels */
 .ct-confirm, .ct-done { display: none; }
 .ct-dl { display: grid; }
@@ -214,6 +216,8 @@
                 <textarea class="ct-textarea" name="message" placeholder="お問い合わせ内容は、こちらにご記載ください。"></textarea>
               </div>
             </div>
+            <!-- ボット対策：人には見えない入力欄。値が入っていたら送信を破棄する -->
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
             <div class="ct-submit-bar">
               <button class="ct-submit" type="submit">確認画面へ進む <span data-ic="chev"></span></button>
               <p class="ct-privacy">※ ご入力いただいた個人情報は、お問い合わせへの対応のみに利用いたします。</p>
@@ -230,6 +234,7 @@
               <button class="ct-back" type="button" id="btn-back"><span data-ic="chevL"></span>修正する</button>
               <button class="ct-submit" type="button" id="btn-send">この内容で送信する <span data-ic="send"></span></button>
             </div>
+            <p class="ct-send-error" id="send-error" role="alert" hidden>送信できませんでした。時間をおいて再度お試しいただくか、お電話（047-410-1266）でお問い合わせください。</p>
           </div>
         </div>
 
@@ -304,7 +309,19 @@ document.getElementById("btn-back").addEventListener("click", () => {
   inputView.style.display = "block";
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
-document.getElementById("btn-send").addEventListener("click", () => {
+const sendBtn = document.getElementById("btn-send");
+const sendError = document.getElementById("send-error");
+sendBtn.addEventListener("click", async () => {
+  sendBtn.disabled = true;
+  sendError.hidden = true;
+  let ok = false;
+  try {
+    const res = await fetch("/contact-send.php", { method: "POST", body: new FormData(form) });
+    ok = res.ok && (await res.json()).ok === true;
+  } catch (_) { /* 通信エラーは下で表示 */ }
+  sendBtn.disabled = false;
+  if (!ok) { sendError.hidden = false; return; }
+  form.reset();
   confirmView.style.display = "none";
   doneView.style.display = "block";
   window.scrollTo({ top: 0, behavior: "smooth" });
