@@ -148,9 +148,9 @@ const EIC = {
 };
 
 const PRINTS = [
-  { name: "住宅性能評価業務規程", url: "https://drive.google.com/file/d/1sreR_C2sI_wReb-s8MN7kAaCCzi4v0wl/view" },
-  { name: "住宅性能評価業務約款", url: "https://drive.google.com/file/d/1H-33_hashQoDPD7fw6iTjczmccNof_aa/view" },
-  { name: "料金表印刷用",         url: "https://drive.google.com/file/d/1e-Tus-8MitU6v1ZWzIn0BSLzemugdeIS/view" },
+  { name: "住宅性能評価業務規程", url: "/document/etc/20261214_seino_gyoumukitei_ver20.pdf" },
+  { name: "住宅性能評価業務約款", url: "/document/etc/seino_yakkan2.pdf" },
+  { name: "料金表印刷用",         url: "/charge/seino_08_20250401.pdf" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
   `<a class="ev-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${EIC.print}</a>`).join("");
@@ -178,27 +178,27 @@ document.getElementById("info-body").innerHTML = INFO.map(r =>
 
 const DOC_GROUPS = [
   { label: "共同住宅申請書", items: [
-    { name: "設計住宅性能評価申請書類（共同住宅）", url: "https://drive.google.com/uc?export=download&id=1gWQuIt8LVD0xK9cduB7HEemmmI82Ubxt" },
-    { name: "変更設計住宅性能評価申請書",           url: "https://drive.google.com/file/d/1_-AS2tE9Ky22JkcTTtlzlwEYacV2CoY5/view" },
-    { name: "建設住宅性能評価申請書類（共同住宅）", url: "https://drive.google.com/uc?export=download&id=1VmQrTLUyM5QXPFLGmRysY_-gqoxPlHg5" },
-    { name: "建設躯体間天井高さチェックシート",     url: "https://drive.google.com/file/d/1ZmM7Ws5ftI8G-zo45SVuvYEqBHBRWdZ7/view" },
-    { name: "完了通知書及び検査依頼書",             url: "https://drive.google.com/file/d/1AW-3rzUwUy1ennmREg4ygMR3JBJSbN43/view" },
+    { name: "設計住宅性能評価申請書類（共同住宅）", url: "/hyokadoc/Apt/20260401_Apt_Aply.zip" },
+    { name: "変更設計住宅性能評価申請書",           url: "/hyokadoc/Apt/Chg_dsgn_Aply_Apt.xls" },
+    { name: "建設住宅性能評価申請書類（共同住宅）", url: "/hyokadoc/Apt/20250410_Apt_Bldg_Aply.zip" },
+    { name: "建設躯体間天井高さチェックシート",     url: "/hyokadoc/Apt/CS_ceeling_height.xlsx" },
+    { name: "完了通知書及び検査依頼書",             url: "/hyokadoc/Apt/kanryo_tsuuchi.xls" },
   ]},
   { label: "戸建て住宅申請書", items: [
-    { name: "設計住宅性能評価申請書類（戸建住宅）", url: "https://drive.google.com/uc?export=download&id=1P1PkYGltY0XCyi0BECa87HPd6UIAZOZj" },
-    { name: "変更設計住宅性能評価申請書",           url: "https://drive.google.com/file/d/1saq6CPbmfwvKqIUdSFGhTOAt3m6-fMp9/view" },
-    { name: "建設住宅性能評価申請書類（戸建住宅）", url: "https://drive.google.com/uc?export=download&id=1cQ81sgWnZnvHTylDUJ2PCQs9mLXFWYAE" },
-    { name: "検査依頼書（戸建用）",                 url: "https://drive.google.com/file/d/13heYcP2jjWgz3A58rFErF8MiCLcDPpgr/view" },
+    { name: "設計住宅性能評価申請書類（戸建住宅）", url: "/hyokadoc/Fh/20260401_Fh_Aply.zip" },
+    { name: "変更設計住宅性能評価申請書",           url: "/hyokadoc/Fh/Fh_Ch_aply_dsgn_20221001.xls" },
+    { name: "建設住宅性能評価申請書類（戸建住宅）", url: "/hyokadoc/Fh/20250410_Fh_Bldg_Aply.zip" },
+    { name: "検査依頼書（戸建用）",                 url: "/hyokadoc/Fh/Fh_Ofr&ispn.xls" },
   ]},
   { label: "変更届", items: [
-    { name: "変更申告書",     url: "https://drive.google.com/file/d/16gBT9yQYuBt-ELlSYOyqI3Y4b5SWX2uf/view" },
-    { name: "申請者等変更届", url: "https://drive.google.com/file/d/1_WwgkIoJnBrwEHnPn_eqb7hPWeSkTits/view" },
-    { name: "取下げ届",       url: "https://drive.google.com/file/d/19MVg4YTR0ispr52_jleB2S_5k_YaSDrK/view" },
+    { name: "変更申告書",     url: "/hyokadoc/Rpt_Ch/Ch_sinkoku_130528.xls" },
+    { name: "申請者等変更届", url: "/hyokadoc/Rpt_Ch/Name_Ch.xls" },
+    { name: "取下げ届",       url: "/hyokadoc/Rpt_Ch/torisage_20210401.xls" },
   ]},
   { label: "長期確認申請書", items: [
-    { name: "長期確認申請書",       url: "https://drive.google.com/file/d/1Pqi3YnPeKkE80Dn1TPatpAMOdsocAZZv/view" },
-    { name: "変更長期確認申請書",   url: "https://drive.google.com/file/d/1UvYiyYil40m2ZK1-isqonKeK0LLXl7mP/view" },
-    { name: "軽微変更該当証明申請書", url: "https://drive.google.com/file/d/1SW7nBwULvtkyAb2MRk-WbkS6wz_ixTzV/view" },
+    { name: "長期確認申請書",       url: "/hyokadoc/tyokaku_02.xls" },
+    { name: "変更長期確認申請書",   url: "/hyokadoc/tyokakuhenko_02.xls" },
+    { name: "軽微変更該当証明申請書", url: "/hyokadoc/keibi_02.xls" },
   ]},
 ];
 document.getElementById("doc-groups").innerHTML = DOC_GROUPS.map(g => `

@@ -165,10 +165,10 @@ document.getElementById("head-icon").innerHTML = BIC.fileDl;
 document.getElementById("rec-chev").innerHTML = BIC.chev;
 
 const PRINTS = [
-  { name: "BELS業務規程", url: "https://drive.google.com/file/d/1bAP9QcGd5yFsCloEPSVHZ1JgrwbPFAFr/view" },
-  { name: "BELS業務約款", url: "https://drive.google.com/file/d/1IRtmy6VjvypRBEDhzDpH1FO8mP6bOofl/view" },
-  { name: "料金表",         url: "https://drive.google.com/file/d/1YQ7ohlXzIi2_9sQGG0sL_sbUe4vUHBiD/view" },
-  { name: "料金規程",       url: "https://drive.google.com/file/d/1-bBnjPdIhVZHnK2B4ypcHILIMoeMcIrK/view" },
+  { name: "BELS業務規程", url: "/document/etc/20260515_belskitei_ver08.pdf" },
+  { name: "BELS業務約款", url: "/document/etc/20251031_belsyakkan_ver06.pdf" },
+  { name: "料金表",         url: "/charge/bels_charge_05_20250416.pdf" },
+  { name: "料金規程",       url: "/document/etc/20250401_belsryokinkitei_ver04.pdf" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
   `<a class="bl-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${BIC.print}</a>`).join("");
@@ -183,13 +183,13 @@ document.getElementById("info-body").innerHTML = INFO.map(([th, td]) =>
   `<tr><th>${th}</th><td>${td}</td></tr>`).join("");
 
 const DOCS = [
-  { name: "評価申請書R8.4.1〜",     url: "https://drive.google.com/file/d/1bzVdJww5WW0SeH6fBpPlXFkdkH67OVOd/view" },
-  { name: "変更評価申請書R8.4.1〜", url: "https://drive.google.com/file/d/1BXmYODW7gDeA_4yGphMmzAixVc_8o3CT/view" },
-  { name: "設計内容説明書R8.4.1〜", url: "https://drive.google.com/file/d/1uLqDAfLetaBbv0b_T-OosV8vA4P1e2Wq/view" },
-  { name: "評価物件掲載承諾書",     url: "https://drive.google.com/file/d/1muZVbDky2Dhki_rGuDMwIM3FTh9hnpuS/view" },
-  { name: "委任状",                 url: "https://drive.google.com/file/d/139jQ1nKjDEAi1l9C6mBUTJRPuS2ozxBy/view" },
-  { name: "再交付申請書",           url: "https://drive.google.com/file/d/1tn1V5j9nAZqkOFW2sNbh0X3uKkSnLPzd/view" },
-  { name: "取下げ届",               url: "https://drive.google.com/file/d/1IS2290IY18vWB-M-NTwPkHiuPA7bDJFF/view" },
+  { name: "評価申請書R8.4.1〜",     url: "/belsdoc/20260401_aply13.xls" },
+  { name: "変更評価申請書R8.4.1〜", url: "/belsdoc/20260401_henkoaply13.xls" },
+  { name: "設計内容説明書R8.4.1〜", url: "/belsdoc/20260401_naiyou09.xlsx" },
+  { name: "評価物件掲載承諾書",     url: "/belsdoc/20250401_keisai07.xlsx" },
+  { name: "委任状",                 url: "/belsdoc/20210401_inin02.xlsx" },
+  { name: "再交付申請書",           url: "/belsdoc/20210401_saikoufu02.xlsx" },
+  { name: "取下げ届",               url: "/belsdoc/20240401_torisage03.xlsx" },
 ];
 document.getElementById("doc-grid").innerHTML = DOCS.map((d, i) => {
   const isSolo = i === DOCS.length - 1 && DOCS.length % 2 === 1;

@@ -167,9 +167,9 @@ document.getElementById("rec-ic").innerHTML = NIC.doc;
 document.getElementById("rec-chev").innerHTML = NIC.chev;
 
 const PRINTS = [
-  { name: "省エネ判定業務規程", url: "https://drive.google.com/file/d/1zhVsEvVZhz0icdww8Xv_jmJgNZQdd5pI/view" },
-  { name: "省エネ判定業務約款", url: "https://drive.google.com/file/d/1JvwreTYlMhTBiv7mVwX3iLsZ0c_TGRsb/view" },
-  { name: "料金表印刷用",       url: "https://drive.google.com/file/d/1XhggA7qCNzMPblJgDFvxYDQJP25afInM/view" },
+  { name: "省エネ判定業務規程", url: "/enedoc/20250401_enekitei_ver08.pdf" },
+  { name: "省エネ判定業務約款", url: "/enedoc/20251107_yakkan_ver02.pdf" },
+  { name: "料金表印刷用",       url: "/charge/hantei_01_20250401.pdf" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
   `<a class="en-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${NIC.print}</a>`).join("");
@@ -189,17 +189,17 @@ document.getElementById("info-body").innerHTML = INFO.map(([th, td]) =>
   `<tr><th>${th}</th><td>${td}</td></tr>`).join("");
 
 const DOCS = [
-  { name: "計画書",               url: "https://drive.google.com/file/d/1e_foMVzrpEVRdljYjHa5vg9FhFXgbR_8/view" },
-  { name: "変更計画書",           url: "https://drive.google.com/file/d/1tNe4yxPOrf1837AmY03ACk50Hj7bE9bt/view" },
-  { name: "軽微変更該当証明申請書", url: "https://drive.google.com/file/d/16DL_Fe1aIvjOxIgxWLxtl9aAO5nw5OrS/view" },
-  { name: "軽微な変更説明書",     url: "https://drive.google.com/file/d/1vei08ZtHJFrqCx1zub73tlBJSR1p28S8/view" },
-  { name: "設計内容説明書",       url: "https://drive.google.com/file/d/1cCkkOhPhdiCwDAtRTfKcN4zPPPAxb0YR/view" },
-  { name: "監理報告書",           url: "https://drive.google.com/file/d/1O04CJSO_r-9VmJylIqBAG19W8KYozJPY/view" },
-  { name: "宣言書",               url: "https://drive.google.com/file/d/1zDW8P_Z1DCLo_0RwTTGlMd7Nei5H3udw/view" },
-  { name: "記載事項変更届",       url: "https://drive.google.com/file/d/1OpYHnpy8xs3cjwUYSXtK6u9sij1DJgrG/view" },
-  { name: "取下げ届",             url: "https://drive.google.com/file/d/1o5C0H4RsyN8sH69kpfyEIju9AMju_Plj/view" },
-  { name: "再交付申請書",         url: "https://drive.google.com/file/d/1_dTo0Ngyrpjb39X_mUxvCMuWY6cQ8XST/view" },
-  { name: "委任状",               url: "https://drive.google.com/file/d/1SqDoO55kWavom1DVDSWwF_kJMTrqRH5r/view" },
+  { name: "計画書",               url: "/enedoc/keikaku_07.xls" },
+  { name: "変更計画書",           url: "/enedoc/henko_08.xls" },
+  { name: "軽微変更該当証明申請書", url: "/enedoc/keibi_07%20.xls" },
+  { name: "軽微な変更説明書",     url: "/enedoc/enekeibisetumei_04.xlsx" },
+  { name: "設計内容説明書",       url: "/enedoc/naiyo_03.xlsx" },
+  { name: "監理報告書",           url: "/enedoc/report_kanri_04.xlsx" },
+  { name: "宣言書",               url: "/enedoc/sengen_01.xls" },
+  { name: "記載事項変更届",       url: "/enedoc/enekisai_03.xlsx" },
+  { name: "取下げ届",             url: "/enedoc/enetorisage_03.xls" },
+  { name: "再交付申請書",         url: "/enedoc/saikofu_01.xlsx" },
+  { name: "委任状",               url: "/enedoc/inin_03.xls" },
 ];
 document.getElementById("doc-grid").innerHTML = DOCS.map(d => {
   const ext = d.url && d.url !== "#" ? ' target="_blank" rel="noopener"' : "";
