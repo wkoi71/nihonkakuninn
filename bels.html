@@ -167,14 +167,15 @@ document.getElementById("rec-chev").innerHTML = BIC.chev;
 const PRINTS = [
   { name: "BELS業務規程", url: "https://drive.google.com/file/d/1bAP9QcGd5yFsCloEPSVHZ1JgrwbPFAFr/view" },
   { name: "BELS業務約款", url: "https://drive.google.com/file/d/1IRtmy6VjvypRBEDhzDpH1FO8mP6bOofl/view" },
-  { name: "料金表印刷用",   url: "https://drive.google.com/file/d/1YQ7ohlXzIi2_9sQGG0sL_sbUe4vUHBiD/view" },
+  { name: "料金表",         url: "https://drive.google.com/file/d/1YQ7ohlXzIi2_9sQGG0sL_sbUe4vUHBiD/view" },
+  { name: "料金規程",       url: "https://drive.google.com/file/d/1-bBnjPdIhVZHnK2B4ypcHILIMoeMcIrK/view" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
   `<a class="bl-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${BIC.print}</a>`).join("");
 
 const INFO = [
   ["【申請対象住宅】", "住宅及び非住宅"],
-  ["【業務区域】", "茨城県・栃木県・群馬県・埼玉県・千葉県\n東京都（島しょ部を除く）・神奈川県・山梨県・長野県"],
+  ["【業務区域】", "茨城県・栃木県・群馬県・埼玉県・千葉県・東京都（島しょ部を除く）・\n神奈川県・山梨県・長野県"],
   ["【登録番号】", "088"],
   ["【業務開始日】", "平成29年7月7日"],
 ];

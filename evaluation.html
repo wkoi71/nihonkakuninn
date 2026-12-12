@@ -157,9 +157,9 @@ document.getElementById("prints").innerHTML = PRINTS.map(p =>
 
 const INFO = [
   { th: "これまでの評価実績", td: '<a href="https://www.hyoukakyoukai.or.jp/teikyo_joho/jisseki.php" target="_blank" rel="noopener">ここをクリックしてください</a>' },
-  { th: "登録をおこなっている評価員の人数", td: "10名" },
+  { th: "登録を行っている評価員の人数", td: "10名" },
   { th: "評価の業務を行う部門の専任の管理者の氏名", td: "市原　浩樹" },
-  { th: "登録をおこなった年月日", td: "令和7年1月20日（更新）" },
+  { th: "登録を行った年月日", td: "令和7年1月20日（更新）" },
   { band: "規則第17条で定める掲示の記載事項" },
   { th: "登録区分", td: "法第7条第2項第1号から第3号までに掲げる住宅に係る施行規則第9条第1号から第2号までに掲げる区分" },
   { th: "登録番号", td: "関東地方整備局長第22号" },
@@ -168,9 +168,9 @@ const INFO = [
   { th: "主たる事務所所在地", td: "千葉県船橋市山野町161番地1\nTEL　047-410-1266" },
   { th: "実施する住宅性能評価の種類", td: "設計住宅性能評価\n建設住宅性能評価（新築住宅）" },
   { th: "住宅性能評価を行う住宅の種類", td: "50,000㎡以内の住宅" },
-  { th: "住宅性能評価を行う区域", td: "茨城県、栃木県、群馬県、埼玉県、千葉県\n東京都（島しょ部を除く）、神奈川県、山梨県、長野県の全域" },
+  { th: "住宅性能評価を行う区域", td: "茨城県、栃木県、群馬県、埼玉県、千葉県、東京都（島しょ部を除く）、\n神奈川県、山梨県、長野県の全域" },
   { th: "確認を行う住宅の種類", td: "50,000㎡以内の住宅" },
-  { th: "確認を行う区域", td: "茨城県、栃木県、群馬県、埼玉県、千葉県\n東京都（島しょ部を除く）、神奈川県、山梨県、長野県の全域" },
+  { th: "確認を行う区域", td: "茨城県、栃木県、群馬県、埼玉県、千葉県、東京都（島しょ部を除く）、\n神奈川県、山梨県、長野県の全域" },
 ];
 document.getElementById("info-body").innerHTML = INFO.map(r =>
   r.band ? `<tr class="band"><td colspan="2">${r.band}</td></tr>`
@@ -198,7 +198,7 @@ const DOC_GROUPS = [
   { label: "長期確認申請書", items: [
     { name: "長期確認申請書",       url: "https://drive.google.com/file/d/1Pqi3YnPeKkE80Dn1TPatpAMOdsocAZZv/view" },
     { name: "変更長期確認申請書",   url: "https://drive.google.com/file/d/1UvYiyYil40m2ZK1-isqonKeK0LLXl7mP/view" },
-    { name: "軽微変更該当証明申請書", url: "https://drive.google.com/file/d/1fWUioFqbyzuYbojvcuvVLaGdVzCdwg2L/view" },
+    { name: "軽微変更該当証明申請書", url: "https://drive.google.com/file/d/1SW7nBwULvtkyAb2MRk-WbkS6wz_ixTzV/view" },
   ]},
 ];
 document.getElementById("doc-groups").innerHTML = DOC_GROUPS.map(g => `

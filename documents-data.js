@@ -27,7 +27,7 @@ const DOC_GROUPS = [
     label: "計画変更関係", icon: "edit", tint: "teal",
     items: [
       { name: "計画変更申請書（建築物）R8.11.1〜", type: "DOCX", url: "https://drive.google.com/file/d/17bT2gb8yfZAvhyS99IUiSsqv9E7eiD7n/view" },
-      { name: "計画変更申請書（工作物）", type: "DOC", url: "https://drive.google.com/file/d/1JCo8259wF6EyDSpJcQAGNmnDMMYuw8E9/view" },
+      { name: "計画変更申請書（工作物・第1項）", type: "DOC", url: "https://drive.google.com/file/d/1JCo8259wF6EyDSpJcQAGNmnDMMYuw8E9/view" },
       { name: "計画変更申請書（昇降機）", type: "DOCX", url: "https://drive.google.com/file/d/146Ci5c4Vu4ZNBuvDhy1h8QmzQT7OINzk/view" },
       { name: "計画変更通知書（建築物）R8.11.1〜", type: "DOCX", url: "https://drive.google.com/file/d/1RFUI8hxLMknbGRw0IDPeWhp0LEyZfu6c/view" },
       { name: "計画変更通知書（工作物）", type: "DOC", url: "https://drive.google.com/file/d/1KJcGq_zWZSRiLWjsWNvRj-9av1ggLUDM/view" },
@@ -44,7 +44,7 @@ const DOC_GROUPS = [
       { name: "委任状", type: "XLSX", url: "https://drive.google.com/file/d/1m4a77dH05q0BqCvJDhxagyRDe6_d73ZP/view" },
       { name: "東京都建築基準法施行細則様式一覧", url: "https://www.toshiseibi.metro.tokyo.lg.jp/kenchiku_kaihatsu/kenchiku_gyosei/gyosei/kijun/kn/k8" },
       { name: "中間・完了検査時の提出書類及び提示書類一覧", type: "PDF", url: "https://drive.google.com/file/d/1ksNBgf5zdn2Q2VcWhXRoXZdV-IpM_-9i/view" },
-      { name: "建築工事施工計画書等提出書類一覧（東京都の場合）", type: "PDF", url: "https://drive.google.com/file/d/1_3zrkZ5jU9iZgP39JMknMF5pAWHeAVX4/view" },
+      { name: "建築工事施工計画等提出書類一覧（東京都の場合）", type: "PDF", url: "https://drive.google.com/file/d/1_3zrkZ5jU9iZgP39JMknMF5pAWHeAVX4/view" },
     ],
   },
   {
