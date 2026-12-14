@@ -153,7 +153,7 @@ const PRINTS = [
   { name: "料金表印刷用",         url: "/charge/seino_08_20250401.pdf" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
-  `<a class="ev-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${EIC.print}</a>`).join("");
+  `<a class="ev-print" href="${p.url}"${linkTarget(p.url)}>${p.name} ${EIC.print}</a>`).join("");
 
 const INFO = [
   { th: "これまでの評価実績", td: '<a href="https://www.hyoukakyoukai.or.jp/teikyo_joho/jisseki_disp.php?T=1" target="_blank" rel="noopener">ここをクリックしてください</a>' },
@@ -205,7 +205,7 @@ document.getElementById("doc-groups").innerHTML = DOC_GROUPS.map(g => `
   <div class="ev-group">
     <div class="ev-group__label"><span>${g.label}</span></div>
     <div class="ev-dl-grid">
-      ${g.items.map(it => `<a class="ev-dl" href="${it.url}" target="_blank" rel="noopener"><span class="lbl">${it.name}</span>${EIC.dl}</a>`).join("")}
+      ${g.items.map(it => `<a class="ev-dl" href="${it.url}"${linkTarget(it.url)}><span class="lbl">${it.name}</span>${EIC.dl}</a>`).join("")}
     </div>
   </div>`).join("");
 </script>

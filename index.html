@@ -726,7 +726,7 @@ function renderDocs() {
   acc.innerHTML = DOC_GROUPS.map((g, gi) => {
     const links = g.items.map(it => {
       const ft = fileType(it.url, it.type);
-      return `<a class="doc-link" href="${it.url}" target="_blank" rel="noopener">
+      return `<a class="doc-link" href="${it.url}"${linkTarget(it.url)}>
         <span class="doc-link__ft ft-${ft.toLowerCase()}">${ft}</span>
         <span class="doc-link__name">${it.name}</span>
         <span class="doc-link__dl">${IC.download}</span>

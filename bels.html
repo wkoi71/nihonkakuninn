@@ -171,7 +171,7 @@ const PRINTS = [
   { name: "料金規程",       url: "/document/etc/20250401_belsryokinkitei_ver04.pdf" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
-  `<a class="bl-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${BIC.print}</a>`).join("");
+  `<a class="bl-print" href="${p.url}"${linkTarget(p.url)}>${p.name} ${BIC.print}</a>`).join("");
 
 const INFO = [
   ["【申請対象住宅】", "住宅及び非住宅"],
@@ -193,7 +193,7 @@ const DOCS = [
 ];
 document.getElementById("doc-grid").innerHTML = DOCS.map((d, i) => {
   const isSolo = i === DOCS.length - 1 && DOCS.length % 2 === 1;
-  const ext = d.url && d.url !== "#" ? ' target="_blank" rel="noopener"' : "";
+  const ext = linkTarget(d.url);
   return `<a class="bl-dl${isSolo ? " solo" : ""}" href="${d.url}"${ext}><span class="lbl">${d.name}</span>${BIC.fileDl}</a>`;
 }).join("");
 </script>

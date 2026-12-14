@@ -172,7 +172,7 @@ const PRINTS = [
   { name: "料金表印刷用",       url: "/charge/hantei_01_20250401.pdf" },
 ];
 document.getElementById("prints").innerHTML = PRINTS.map(p =>
-  `<a class="en-print" href="${p.url}" target="_blank" rel="noopener">${p.name} ${NIC.print}</a>`).join("");
+  `<a class="en-print" href="${p.url}"${linkTarget(p.url)}>${p.name} ${NIC.print}</a>`).join("");
 
 const INFO = [
   ["登録を行っている判定員の人数", "5名"],
@@ -202,7 +202,7 @@ const DOCS = [
   { name: "委任状",               url: "/enedoc/inin_03.xls" },
 ];
 document.getElementById("doc-grid").innerHTML = DOCS.map(d => {
-  const ext = d.url && d.url !== "#" ? ' target="_blank" rel="noopener"' : "";
+  const ext = linkTarget(d.url);
   return `<a class="en-dl" href="${d.url}"${ext}><span class="lbl">${d.name}</span>${NIC.dl}</a>`;
 }).join("");
 </script>

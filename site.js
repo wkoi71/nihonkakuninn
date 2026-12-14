@@ -24,6 +24,17 @@ const IC = {
 /* --- logo lockup (icon + wordmark) --- */
 const LOGO = `<img class="brand__logo" src="assets/logo.png" alt="日本確認センター">`;
 
+/* --- target attrs for document links ---
+   PDFs and external pages open in a new tab (browsers preview them there).
+   Word/Excel/ZIP download in place: a new tab would stay empty
+   (Edge leaves a blank "無題" tab behind). */
+function linkTarget(url) {
+  if (!url || url === "#") return "";
+  const isExternal = /^https?:\/\//i.test(url);
+  const isPdf = /\.pdf(?:[?#]|$)/i.test(url);
+  return isExternal || isPdf ? ' target="_blank" rel="noopener"' : "";
+}
+
 /* --- background cityscape (fixed, faint) --- */
 function bgCityscape() {
   return `

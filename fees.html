@@ -364,7 +364,7 @@ document.getElementById("org-ic").innerHTML = ICX.org;
 
 /* download buttons */
 document.getElementById("dl-grid").innerHTML = FEE_DOWNLOADS.map(d => `
-  <a class="fee-dl" href="${d.url}"${d.url !== "#" ? ' target="_blank" rel="noopener"' : ""}>
+  <a class="fee-dl" href="${d.url}"${linkTarget(d.url)}>
     <span class="fee-dl__ico">${IC.download}</span>
     <span class="lbl">${d.label}</span>
     ${d.pdf ? '<span class="pdf-tag">PDF</span>' : ""}

@@ -316,7 +316,7 @@ document.getElementById("submit-list").innerHTML = SUBMIT_DOCS.map((d, i) =>
   `<li><span class="n">${i + 1}</span><span>${d}</span></li>`).join("");
 
 document.getElementById("insp-dls").innerHTML = INSP_DLS.map(d => `
-  <a class="flow-dl" href="${d.url}"${d.url !== "#" ? ' target="_blank" rel="noopener"' : ""}>
+  <a class="flow-dl" href="${d.url}"${linkTarget(d.url)}>
     <span class="lbl">${d.label}</span>
     <span class="ft ${d.type}">${d.type.toUpperCase()}</span>
     <span class="flow-dl__ic">${FIC.doc}</span>
