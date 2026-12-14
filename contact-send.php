@@ -13,7 +13,8 @@ header('Content-Type: application/json; charset=UTF-8');
 
 const MAIL_TO   = 'toiawase@jac.biz-web.jp';
 const MAIL_FROM = 'toiawase@jac.biz-web.jp';
-const SITE_HOST = 'jac.biz-web.jp';
+/* サイトは www あり・なしの両方で表示されるため、どちらからの送信も受け付ける */
+const SITE_HOSTS = ['jac.biz-web.jp', 'www.jac.biz-web.jp'];
 const TYPES     = ['採用について', 'その他'];
 
 function respond(int $status, array $body): void {
@@ -38,7 +39,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
 
 /* 他サイトのページからの送信は受け付けない */
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-if ($origin !== '' && parse_url($origin, PHP_URL_HOST) !== SITE_HOST) {
+if ($origin !== '' && !in_array(parse_url($origin, PHP_URL_HOST), SITE_HOSTS, true)) {
   respond(403, ['ok' => false, 'error' => 'origin']);
 }
 
